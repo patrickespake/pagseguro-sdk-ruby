@@ -19,13 +19,13 @@ Gem::Specification.new do |spec|
   spec.required_ruby_version = ">= 1.9.3"
 
   spec.add_runtime_dependency "aitch", "~> 0.2"
-  spec.add_runtime_dependency "nokogiri", "~> 1.6"
-  spec.add_runtime_dependency "i18n", "~> 0.7"
-  spec.add_runtime_dependency "json", "~> 2.3"
+  spec.add_runtime_dependency "nokogiri", ">= 1.6"
+  spec.add_runtime_dependency "i18n", ">= 0.7"
+  spec.add_runtime_dependency "json", ">= 1.8"
 
-  spec.add_development_dependency "bundler", "~> 1.7"
+  spec.add_development_dependency "bundler", ">= 1.7"
   spec.add_development_dependency "rake", ">= 12.3.3"
   spec.add_development_dependency "rspec", "~> 3.0"
   spec.add_development_dependency "fakeweb", "~> 1.3"
-  spec.add_development_dependency "activesupport", "~> 4.0"
+  spec.add_development_dependency "activesupport", ">= 4.0"
 end
